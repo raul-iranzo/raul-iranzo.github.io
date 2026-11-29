@@ -471,3 +471,21 @@ h2 {
 .papers + .section-header {
   margin-top: 20px;
 }
+/* Mobile only: paper summary collapsed behind "summary" + arrow (CSS only, hidden checkbox + label) */
+.summary-toggle, .summary-link { display: none; }
+.paper-links label { color: var(--accent); cursor: pointer; }
+.paper-links label:hover, .summary-toggle:checked ~ .paper-links label { color: var(--accent-hover); }
+.paper-links label::after {
+  content: ""; display: inline-block; width: 0.38em; height: 0.38em;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg); margin: 0 0 0.22em 0.4em; transition: transform 0.15s;
+}
+.summary-toggle:checked ~ .paper-links label::after { transform: rotate(-135deg); margin-bottom: 0; }
+.summary-toggle:focus-visible ~ .paper-links label { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .summary-toggle { display: block; position: absolute; opacity: 0; pointer-events: none; }
+  .summary-link { display: inline; }
+  .summary-toggle ~ .paper-desc { display: none; }
+  .summary-toggle:checked ~ .paper-desc { display: block; }
+}
+.equal-note { color: var(--text-muted); white-space: nowrap; }
