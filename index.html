@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Raúl Iranzo</title>
+    <meta name="author" content="Raúl Iranzo">
+    <meta name="description" content="Raúl Iranzo — PhD student in computer vision at the University of Zaragoza working on metric-scale 3D reconstruction, SLAM and depth estimation.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Raúl Iranzo">
+    <meta property="og:description" content="PhD student in computer vision at the University of Zaragoza working on metric-scale 3D reconstruction, SLAM and depth estimation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://raul-iranzo.github.io/">
+    <meta property="og:image" content="https://raul-iranzo.github.io/images/RaulIranzo.webp">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Raúl Iranzo</h1>
+          <p>
+            I'm a PhD student in computer vision at the <a href="https://www.unizar.es/">University of Zaragoza</a>, in the Robotics, Computer Vision and Artificial Intelligence group (<a href="https://ropert.i3a.es/">RoPeRT</a>), under the supervision of <a href="https://ropert.i3a.es/jose-ma-martinez-montiel/">José M. M. Montiel</a>.
+          </p>
+          <p>
+            I work on metric 3D reconstruction, SLAM and self-supervised depth estimation, currently applied to real endoscopy within the European projects <a href="https://cordis.europa.eu/project/id/863146">EndoMapper</a> and <a href="https://cordis.europa.eu/project/id/101211633">EndoCartoScope</a>.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:riranzo@unizar.es">Email</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/ra%C3%BAl-iranzo-956620268/">LinkedIn</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=tqubbHoAAAAJ">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://orcid.org/0009-0000-6726-923X">ORCID</a> &nbsp;/&nbsp;
+            <a href="https://github.com/raul-iranzo">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <img src="images/RaulIranzo.webp" alt="Raúl Iranzo" width="405" height="405">
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Publications</h2>
+      </section>
+
+      <section class="papers">
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/c3vd_defcol.webp" alt="C3VD-DEFCOL: deforming colon mesh, sim-to-real frames and diffuse renders" width="160" height="111">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://durrlab.github.io/C3VDv3/" target="_blank" rel="noopener" class="papertitle">C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance</a>
+          <div class="paper-authors"><span class="author">Ethan Luk</span>, <span class="author">Mayank V. Golhar</span>, <span class="author">Anthony Song</span>, <strong>Raúl Iranzo</strong>, <span class="author">Víctor M. Batlle</span>, <span class="author">Lalithkumar Seenivasan</span>, <span class="author">José M. M. Montiel</span>, <span class="author">Nicholas J. Durr</span></div>
+          <div class="paper-venue"><a href="https://neurips.cc/Conferences/2026" target="_blank" rel="noopener"><em>NeurIPS</em></a>, 2026 &nbsp;(Evaluations and Datasets Track)</div>
+          <div class="paper-links"><a href="https://durrlab.github.io/C3VDv3/" target="_blank" rel="noopener">project page</a> / <a href="https://arxiv.org/abs/2606.07891" target="_blank" rel="noopener">arXiv</a> / <a href="https://neurips.cc/virtual/2026/poster/139182" target="_blank" rel="noopener">poster</a></div>
+          <p class="paper-desc">A benchmark of deformable colonoscopy videos with time-resolved 3D ground truth (depth, normals, optical flow, camera poses and deforming meshes) and realistic sim-to-real appearance, to stress-test 3D reconstruction under deformation.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/endometric.webp" alt="EndoMetric: near-light endoscope model and polyp size estimation" width="160" height="161">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://vmbatlle.com/publications/endometric" target="_blank" rel="noopener" class="papertitle">EndoMetric: Near-Light Monocular Metric Scale Estimation in Endoscopy</a>
+          <div class="paper-authors"><strong>Raúl Iranzo</strong>*, <span class="author">Víctor M. Batlle</span>*, <span class="author">Juan D. Tardós</span>, <span class="author">José M. M. Montiel</span></div>
+          <div class="paper-venue"><a href="https://conferences.miccai.org/2025/en/" target="_blank" rel="noopener"><em>MICCAI</em></a>, 2025 &nbsp;<strong class="award">(Early Acceptance)</strong></div>
+          <div class="paper-links"><a href="https://vmbatlle.com/publications/endometric" target="_blank" rel="noopener">project page</a> / <a href="https://papers.miccai.org/miccai-2025/paper/1790_paper.pdf" target="_blank" rel="noopener">pdf</a> / <a href="https://doi.org/10.1007/978-3-032-05127-1_18" target="_blank" rel="noopener">DOI</a></div>
+          <p class="paper-desc">The first method to recover the metric scale of 3D reconstructions from a standard monocular endoscope, using only the photometry of its near lights. On real colonoscopies, estimated polyp sizes deviate on average 1.0&nbsp;mm from the endoscopists' estimates. <em>* equal contribution.</em></p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Awards</h2>
+      </section>
+
+      <section class="cv-list">
+        <div class="cv-item">
+          <div class="cv-date">2025</div>
+          <div><strong>Academia General Militar Award</strong><br>Best academic record among all engineering Master's degrees at the School of Engineering and Architecture (EINA), University of Zaragoza.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-date">2025</div>
+          <div><strong>Extraordinary Award</strong>, MSc in Robotics, Graphics &amp; Computer Vision<br>Best academic record of the degree, ranked 1st of 25.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-date">2025</div>
+          <div><strong>FPU Predoctoral Fellowship</strong><br>Competitive 4-year PhD fellowship from the Spanish Ministry.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-date">2023</div>
+          <div><strong>Vive Tecnara Award</strong><br>Best academic record among all engineering degrees at the University of Zaragoza.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-date">2023</div>
+          <div><strong>Extraordinary Award</strong>, BSc in Computer Science<br>Best academic record of the degree, ranked 1st of 108.</div>
+        </div>
+      </section>
+
+      <section class="section-header">
+        <h2>Teaching</h2>
+      </section>
+
+      <section class="cv-list">
+        <div class="cv-item">
+          <div class="cv-date">Spring 2027</div>
+          <div><strong>Machine Learning</strong>, Teaching Assistant (lab sessions)<br>BSc in Computer Science, University of Zaragoza.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-date">Fall 2026</div>
+          <div><strong>Computer Vision</strong>, Teaching Assistant (lab sessions)<br>MSc in Robotics, Graphics &amp; Computer Vision, University of Zaragoza.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-date">Spring 2026</div>
+          <div><strong>Computer Vision</strong>, Teaching Assistant (lab sessions)<br>BSc in Electronics &amp; Automation Engineering, University of Zaragoza.</div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Design and source code from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.<br>
+          Last updated: November 2026.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>

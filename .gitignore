@@ -1,0 +1,5 @@
+.DS_Store
+images/originals/
+# Design source files (Affinity)
+*.af
+*~lock~
