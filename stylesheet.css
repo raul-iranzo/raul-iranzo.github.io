@@ -489,3 +489,12 @@ h2 {
   .summary-toggle:checked ~ .paper-desc { display: block; }
 }
 .equal-note { color: var(--text-muted); white-space: nowrap; }
+
+/* More space between the last section (Teaching) and the footer. */
+.site-footer {
+  margin-top: 40px;
+}
+
+/* Conference abstracts / posters under the papers: no thumbnail, a muted label in the image column. */
+.abstract-badge { color: var(--text-muted); font-size: 14px; }
+.abstract-note { color: var(--text-muted); margin-top: 4px; }
