@@ -498,3 +498,65 @@ h2 {
 /* Conference abstracts / posters under the papers: no thumbnail, a muted label in the image column. */
 .abstract-badge { color: var(--text-muted); font-size: 14px; }
 .abstract-note { color: var(--text-muted); margin-top: 4px; }
+
+/* Contact links as README-style badges (shields.io "flat"): gray icon segment + colored label. */
+.bio-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+.badge {
+  display: inline-flex;
+  height: 20px;
+  border-radius: 3px;
+  overflow: hidden;
+  color: #fff;
+  font: 11px/20px Verdana, Geneva, 'DejaVu Sans', sans-serif;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+  white-space: nowrap;
+}
+.badge:hover,
+.badge:focus { color: #fff; }
+.badge:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+.badge-icon,
+.badge-label {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.12), rgba(0, 0, 0, 0.1));
+}
+.badge-icon {
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+  background-color: #555;
+}
+.badge-icon svg { width: 12px; height: 12px; fill: currentColor; }
+.badge-label { padding: 0 7px; background-color: var(--accent); }
+.badge:hover .badge-label,
+.badge:focus-visible .badge-label { background-color: var(--accent-hover); }
+@media (max-width: 640px) {
+  .badge { height: 26px; line-height: 26px; font-size: 12px; }
+  .badge-icon { padding: 0 7px; }
+  .badge-icon svg { width: 14px; height: 14px; }
+}
+
+/* Paper links as badges, one color per kind of link. */
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+.badge-icon svg { fill-rule: evenodd; }
+.badge-arxiv .badge-label { background-color: #b31b1b; }
+.badge-pdf .badge-label { background-color: #c0392b; }
+.badge-doi .badge-label { background-color: #946200; }
+.badge-poster .badge-label { background-color: #6f42c1; }
+.badge-openreview .badge-label { background-color: #3e6775; }
+.paper-links label.badge { color: #fff; background-color: #555; padding: 0 8px; }
+.paper-links label.badge:hover,
+.summary-toggle:checked ~ .paper-links label.badge { color: #fff; }
+.paper-links label.badge::after { align-self: center; margin: -3px 0 0 6px; }
+.summary-toggle:checked ~ .paper-links label.badge::after { margin-top: 3px; }
+@media (max-width: 640px) {
+  .paper-links .badge { height: 24px; line-height: 24px; font-size: 11px; }
+}
