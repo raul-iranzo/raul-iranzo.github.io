@@ -467,8 +467,9 @@ h2 {
   align-items: center;
 }
 
-/* Extra space between the publications and the next section (Awards). */
-.papers + .section-header {
+/* Same extra space before Awards and before Teaching. */
+.papers + .section-header,
+.cv-list + .section-header {
   margin-top: 20px;
 }
 /* Mobile only: paper summary collapsed behind "summary" + arrow (CSS only, hidden checkbox + label) */
@@ -499,64 +500,69 @@ h2 {
 .abstract-badge { color: var(--text-muted); font-size: 14px; }
 .abstract-note { color: var(--text-muted); margin-top: 4px; }
 
-/* Contact links as README-style badges (shields.io "flat"): gray icon segment + colored label. */
-.bio-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px;
-}
-.badge {
-  display: inline-flex;
-  height: 20px;
-  border-radius: 3px;
-  overflow: hidden;
-  color: #fff;
-  font: 11px/20px Verdana, Geneva, 'DejaVu Sans', sans-serif;
-  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
-  white-space: nowrap;
-}
-.badge:hover,
-.badge:focus { color: #fff; }
-.badge:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
-.badge-icon,
-.badge-label {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.12), rgba(0, 0, 0, 0.1));
-}
-.badge-icon {
-  display: flex;
-  align-items: center;
-  padding: 0 5px;
-  background-color: #555;
-}
-.badge-icon svg { width: 12px; height: 12px; fill: currentColor; }
-.badge-label { padding: 0 7px; background-color: var(--accent); }
-.badge:hover .badge-label,
-.badge:focus-visible .badge-label { background-color: var(--accent-hover); }
-@media (max-width: 640px) {
-  .badge { height: 26px; line-height: 26px; font-size: 12px; }
-  .badge-icon { padding: 0 7px; }
-  .badge-icon svg { width: 14px; height: 14px; }
-}
-
-/* Paper links as badges, one color per kind of link. */
+/* Link pills (contact and papers), system font. Contact: white with a hairline border.
+   Icons are cropped to their drawing and sized inline in em, so the gaps look even. */
+.bio-links,
 .paper-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 6px;
+  gap: 8px;
 }
-.badge-icon svg { fill-rule: evenodd; }
-.badge-arxiv .badge-label { background-color: #b31b1b; }
-.badge-pdf .badge-label { background-color: #c0392b; }
-.badge-doi .badge-label { background-color: #946200; }
-.badge-poster .badge-label { background-color: #6f42c1; }
-.badge-openreview .badge-label { background-color: #3e6775; }
-.paper-links label.badge { color: #fff; background-color: #555; padding: 0 8px; }
-.paper-links label.badge:hover,
-.summary-toggle:checked ~ .paper-links label.badge { color: #fff; }
-.paper-links label.badge::after { align-self: center; margin: -3px 0 0 6px; }
+.bio-links { gap: 6px; justify-content: center; }
+.badge,
+.paper-links label.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 25px;
+  padding: 0 11px 0 9px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px #d2d2d7;
+  color: #1d1d1f;
+  font: 500 12px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+.badge:hover,
+.badge:focus-visible,
+.paper-links label.badge:hover {
+  background: #f5f5f7;
+  box-shadow: inset 0 0 0 1px #b8b8be;
+  color: #1d1d1f;
+}
+.badge:focus { color: #1d1d1f; }
+.badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.badge svg { flex: none; fill: currentColor; fill-rule: evenodd; }
+.bio-links .badge { height: 26px; padding: 0 10px 0 9px; font-size: 12.5px; }
+.paper-links label.badge { padding: 0 11px; }
+/* Paper pills: soft tint of one color per kind of link, no border. */
+.paper-links .badge,
+.paper-links .badge:hover,
+.paper-links .badge:focus {
+  background: rgba(var(--tint), 0.1);
+  box-shadow: none;
+  color: rgb(var(--tint));
+}
+.paper-links .badge:hover { background: rgba(var(--tint), 0.18); }
+.badge-project { --tint: 0, 102, 204; }
+.badge-arxiv { --tint: 179, 27, 27; }
+.badge-pdf { --tint: 200, 45, 35; }
+.badge-doi { --tint: 140, 92, 0; }
+.badge-poster { --tint: 111, 66, 193; }
+.badge-openreview { --tint: 52, 94, 108; }
+.paper-links label.badge { background: #f0f0f2; box-shadow: none; }
+.paper-links label.badge:hover { background: #e5e5e9; box-shadow: none; color: #1d1d1f; }
+.summary-toggle:checked ~ .paper-links label.badge { color: #1d1d1f; }
+.paper-links label.badge::after { margin: -3px 0 0; }
 .summary-toggle:checked ~ .paper-links label.badge::after { margin-top: 3px; }
 @media (max-width: 640px) {
-  .paper-links .badge { height: 24px; line-height: 24px; font-size: 11px; }
+  .bio-links { gap: 8px; }
+  .bio-links .badge { height: 28px; padding: 0 13px 0 11px; gap: 6px; font-size: 13px; }
 }
+
+/* Venue line: same visible gap (12px, baseline to cap height) above and below. */
+.paper-venue { margin-top: 5px; }
+.paper-links { margin-top: 9px; }
+.abstract-note { margin-top: 5px; }
